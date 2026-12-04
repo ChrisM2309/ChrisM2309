@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Christopher Marroquín</title>
+  <desc id="d">Full-stack developer and co-founder of C3. Building real systems, communities and opportunities.</desc>
+  <rect width="1200" height="300" fill="#161616"/>
+  <rect x="0" y="0" width="10" height="300" fill="#c5172e"/>
+  <circle cx="1060" cy="150" r="190" fill="#c5172e" opacity="0.10"/>
+  <circle cx="1060" cy="150" r="120" fill="none" stroke="#c9b08a" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="70" y="82" font-family="ui-monospace,Consolas,monospace" font-size="20" letter-spacing="4" fill="#c9b08a">FULL-STACK DEVELOPER · C3 CO-FOUNDER</text>
+  <text x="70" y="168" font-family="Georgia,'Times New Roman',serif" font-size="76" fill="#f0f0f0">Christopher Marroquín</text>
+  <rect x="72" y="192" width="90" height="4" fill="#ea3a52"/>
+  <text x="70" y="244" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="26" fill="#f0f0f0" fill-opacity="0.78">Building real systems, communities and opportunities.</text>
+</svg>
